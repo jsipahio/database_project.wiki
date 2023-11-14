@@ -10,4 +10,7 @@ it should ask you if you want to download the installer for ssms after installin
 https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16  
 1. visual studio code  
 https://code.visualstudio.com/download  
-download the one for your system
+download the one for your system  
+once installed, click on source control  
+if you don't have git installed, it will give you a link to a site you can **git** (haha) it from  
+follow the installer's instructions, and when you relaunch vs code you should be able to use it to clone a repo  
