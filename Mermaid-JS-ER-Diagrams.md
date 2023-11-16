@@ -25,3 +25,5 @@ course{
 }
 ```
 1. create entity relations with the following connectors  
+![image](https://github.com/jsipahio/database_project/assets/116314200/fc9ed6b5-6873-4727-9191-0e13f2f4a368)
+so `course ||--o{ instructor` is a 0 to many relation in both directions between instructor and course, as an instructor may be teaching 0 to many courses, and a course (in this example) has only one instructor.  
